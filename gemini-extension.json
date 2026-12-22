@@ -1,7 +1,7 @@
 {
   "name": "tinyfish",
-  "version": "1.0.0",
-  "description": "Search API for AI agents. TinySearch returns ranked web, news and research-paper results; TinyFetch reads any URL as clean Markdown.",
+  "version": "1.0.1",
+  "description": "TinySearch, TinyFish's web search API built for agents: ranked web, news and research-paper results. TinyFetch reads any URL as clean Markdown.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "tinyfish": {
